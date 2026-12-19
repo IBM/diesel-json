@@ -65,7 +65,7 @@ lazy val diesel = crossProject(JSPlatform, JVMPlatform)
       "-Werror"
     ),
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6" % Test
+      "org.scalameta" %% "munit" % "1.3.7" % Test
     )
   )
   .settings(
@@ -83,7 +83,7 @@ lazy val jsFacade = project
   .settings(copyrightSettings)
   .settings(
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6" % Test
+      "org.scalameta" %% "munit" % "1.3.7" % Test
     )
   )
 
